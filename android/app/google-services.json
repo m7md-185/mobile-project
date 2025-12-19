@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "836788353747",
+    "project_id": "personal-nota-app",
+    "storage_bucket": "personal-nota-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:836788353747:android:20db673086dde525d97226",
+        "android_client_info": {
+          "package_name": "com.example.personal_notes_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3GOOXAkIXaGx0tuKztYLM6zE0TexgbT0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
